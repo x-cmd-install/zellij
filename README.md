@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 36,319 · **Forks**: 1,572 · **Open issues**: 3,042 · **Contributors**: 233
+- **Stars**: 36,335 · **Forks**: 1,578 · **Open issues**: 3,048 · **Contributors**: 233
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 1687 · **Open PRs**: 405 · **Closed issues**: 1448 · **Open issues**: 1594 · **Commits**: 3505
+- **Releases**: 73 · **Merged PRs**: 1687 · **Open PRs**: 408 · **Closed issues**: 1448 · **Open issues**: 1600 · **Commits**: 3505
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 75 | 42 | 27 | 54 | 85 |
-| last60d | 2026-09-29 | 2 | 121 | 73 | 43 | 84 | 133 |
-| 90d | 2026-08-30 | 2 | 138 | 101 | 54 | 126 | 150 |
-| last180d | 2026-06-01 | 4 | 209 | 182 | 96 | 223 | 235 |
-| 360d | 2025-12-03 | 8 | 372 | 283 | 202 | 424 | 429 |
-| last720d | 2024-12-08 | 13 | 492 | 335 | 290 | 703 | 606 |
+| 30d | 2026-10-30 | 2 | 74 | 43 | 27 | 60 | 85 |
+| last60d | 2026-09-30 | 2 | 121 | 76 | 43 | 88 | 133 |
+| 90d | 2026-08-31 | 2 | 137 | 104 | 54 | 132 | 150 |
+| last180d | 2026-06-02 | 4 | 209 | 184 | 96 | 229 | 235 |
+| 360d | 2025-12-04 | 8 | 372 | 286 | 201 | 428 | 429 |
+| last720d | 2024-12-09 | 13 | 492 | 337 | 290 | 708 | 606 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for zellij lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:51:58Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:39:36Z._
