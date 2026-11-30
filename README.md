@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 36,335 · **Forks**: 1,578 · **Open issues**: 3,048 · **Contributors**: 233
+- **Stars**: 36,359 · **Forks**: 1,584 · **Open issues**: 3,051 · **Contributors**: 233
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 1687 · **Open PRs**: 408 · **Closed issues**: 1448 · **Open issues**: 1600 · **Commits**: 3505
+- **Releases**: 73 · **Merged PRs**: 1687 · **Open PRs**: 412 · **Closed issues**: 1448 · **Open issues**: 1603 · **Commits**: 3505
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 74 | 43 | 27 | 60 | 85 |
-| last60d | 2026-09-30 | 2 | 121 | 76 | 43 | 88 | 133 |
-| 90d | 2026-08-31 | 2 | 137 | 104 | 54 | 132 | 150 |
-| last180d | 2026-06-02 | 4 | 209 | 184 | 96 | 229 | 235 |
-| 360d | 2025-12-04 | 8 | 372 | 286 | 201 | 428 | 429 |
-| last720d | 2024-12-09 | 13 | 492 | 337 | 290 | 708 | 606 |
+| 30d | 2026-10-31 | 2 | 74 | 48 | 27 | 61 | 70 |
+| last60d | 2026-10-01 | 2 | 121 | 80 | 43 | 91 | 123 |
+| 90d | 2026-09-01 | 2 | 137 | 107 | 52 | 132 | 149 |
+| last180d | 2026-06-03 | 4 | 209 | 189 | 95 | 232 | 235 |
+| 360d | 2025-12-05 | 8 | 372 | 291 | 200 | 431 | 428 |
+| last720d | 2024-12-10 | 13 | 492 | 341 | 290 | 707 | 606 |
 
 ## Release assets
 
@@ -104,6 +104,19 @@ Lowest-scoring checks:
 | [zellij-x86_64-unknown-linux-musl.sha256sum](https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-musl.sha256sum) | 114 B | `native/linux/x64/musl` |
 | [zellij-x86_64-unknown-linux-musl.tar.gz](https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-musl.tar.gz) | 35.1 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **131** distros on [repology.org](https://repology.org/project/zellij). **25** are ✅ on the latest upstream release, **72** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.46.1` | ✅ latest |
+| Homebrew | `0.46.1` | ✅ latest |
+| Nix unstable | `0.46.0` | ⚠️ outdated |
+| Void | `0.46.1` | ✅ latest |
+| Alpine edge | `0.45.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.45.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for zellij lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `zellij` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -113,4 +126,4 @@ Install metadata for zellij lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:39:36Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:34:03Z._
