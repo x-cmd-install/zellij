@@ -14,14 +14,14 @@ x install zellij
 
 ## Code insight
 
-Total: **586,609** lines of code across **869** files in the top 5 languages.
+Total: **596,211** lines of code across **879** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 571,891 | 7,301 | 34,947 | 794 |
+| Rust | 581,459 | 7,297 | 35,478 | 804 |
 | JavaScript | 6,822 | 473 | 650 | 24 |
-| Protobuf | 5,833 | 71 | 867 | 23 |
-| Toml | 701 | 27 | 81 | 24 |
+| Protobuf | 5,860 | 67 | 870 | 23 |
+| Toml | 708 | 27 | 81 | 24 |
 | Sh | 510 | 4 | 60 | 4 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.46.1` (2026-11-24)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-30
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 36,359 · **Forks**: 1,584 · **Open issues**: 3,051 · **Contributors**: 233
+- **Stars**: 36,395 · **Forks**: 1,588 · **Open issues**: 3,058 · **Contributors**: 234
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 1687 · **Open PRs**: 412 · **Closed issues**: 1448 · **Open issues**: 1603 · **Commits**: 3505
+- **Releases**: 73 · **Merged PRs**: 1689 · **Open PRs**: 415 · **Closed issues**: 1450 · **Open issues**: 1608 · **Commits**: 3507
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 74 | 48 | 27 | 61 | 70 |
-| last60d | 2026-10-01 | 2 | 121 | 80 | 43 | 91 | 123 |
-| 90d | 2026-09-01 | 2 | 137 | 107 | 52 | 132 | 149 |
-| last180d | 2026-06-03 | 4 | 209 | 189 | 95 | 232 | 235 |
-| 360d | 2025-12-05 | 8 | 372 | 291 | 200 | 431 | 428 |
-| last720d | 2024-12-10 | 13 | 492 | 341 | 290 | 707 | 606 |
+| 30d | 2026-11-01 | 2 | 76 | 50 | 29 | 65 | 72 |
+| last60d | 2026-10-02 | 2 | 123 | 83 | 43 | 95 | 125 |
+| 90d | 2026-09-02 | 2 | 139 | 109 | 53 | 133 | 151 |
+| last180d | 2026-06-04 | 4 | 211 | 192 | 97 | 236 | 237 |
+| 360d | 2025-12-06 | 8 | 374 | 293 | 201 | 436 | 430 |
+| last720d | 2024-12-11 | 13 | 494 | 344 | 292 | 708 | 608 |
 
 ## Release assets
 
@@ -104,19 +104,6 @@ Lowest-scoring checks:
 | [zellij-x86_64-unknown-linux-musl.sha256sum](https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-musl.sha256sum) | 114 B | `native/linux/x64/musl` |
 | [zellij-x86_64-unknown-linux-musl.tar.gz](https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-musl.tar.gz) | 35.1 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **131** distros on [repology.org](https://repology.org/project/zellij). **25** are ✅ on the latest upstream release, **72** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.46.1` | ✅ latest |
-| Homebrew | `0.46.1` | ✅ latest |
-| Nix unstable | `0.46.0` | ⚠️ outdated |
-| Void | `0.46.1` | ✅ latest |
-| Alpine edge | `0.45.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.45.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for zellij lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `zellij` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -126,4 +113,4 @@ Install metadata for zellij lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:34:03Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:16:02Z._
