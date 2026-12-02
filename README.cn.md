@@ -30,7 +30,7 @@ x install zellij
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 11/30 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -48,22 +48,22 @@ x install zellij
 
 ## 流行度
 
-- **Star**: 36,395 · **Fork**: 1,588 · **开放 issue**: 3,058 · **贡献者**: 234
+- **Star**: 36,442 · **Fork**: 1,596 · **开放 issue**: 3,061 · **贡献者**: 234
 
 ## 累计统计
 
-- **发布数**: 73 · **已合并 PR**: 1689 · **开放 PR**: 415 · **已关闭 issue**: 1450 · **开放 issue**: 1608 · **提交数**: 3507
+- **发布数**: 73 · **已合并 PR**: 1689 · **开放 PR**: 418 · **已关闭 issue**: 1450 · **开放 issue**: 1611 · **提交数**: 3507
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 76 | 50 | 29 | 65 | 72 |
-| last60d | 2026-10-02 | 2 | 123 | 83 | 43 | 95 | 125 |
-| 90d | 2026-09-02 | 2 | 139 | 109 | 53 | 133 | 151 |
-| last180d | 2026-06-04 | 4 | 211 | 192 | 97 | 236 | 237 |
-| 360d | 2025-12-06 | 8 | 374 | 293 | 201 | 436 | 430 |
-| last720d | 2024-12-11 | 13 | 494 | 344 | 292 | 708 | 608 |
+| 30d | 2026-11-02 | 2 | 74 | 52 | 29 | 68 | 72 |
+| last60d | 2026-10-03 | 2 | 121 | 85 | 42 | 98 | 125 |
+| 90d | 2026-09-03 | 2 | 139 | 111 | 53 | 133 | 151 |
+| last180d | 2026-06-05 | 4 | 211 | 192 | 97 | 239 | 237 |
+| 360d | 2025-12-07 | 8 | 374 | 295 | 201 | 439 | 430 |
+| last720d | 2024-12-12 | 13 | 494 | 346 | 291 | 711 | 608 |
 
 ## Release 资产
 
@@ -113,4 +113,4 @@ zellij 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:16:03Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:40:57Z._

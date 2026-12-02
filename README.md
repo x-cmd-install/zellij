@@ -30,7 +30,7 @@ Overall score: **2.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 11/30 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 36,395 · **Forks**: 1,588 · **Open issues**: 3,058 · **Contributors**: 234
+- **Stars**: 36,442 · **Forks**: 1,596 · **Open issues**: 3,061 · **Contributors**: 234
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 1689 · **Open PRs**: 415 · **Closed issues**: 1450 · **Open issues**: 1608 · **Commits**: 3507
+- **Releases**: 73 · **Merged PRs**: 1689 · **Open PRs**: 418 · **Closed issues**: 1450 · **Open issues**: 1611 · **Commits**: 3507
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 76 | 50 | 29 | 65 | 72 |
-| last60d | 2026-10-02 | 2 | 123 | 83 | 43 | 95 | 125 |
-| 90d | 2026-09-02 | 2 | 139 | 109 | 53 | 133 | 151 |
-| last180d | 2026-06-04 | 4 | 211 | 192 | 97 | 236 | 237 |
-| 360d | 2025-12-06 | 8 | 374 | 293 | 201 | 436 | 430 |
-| last720d | 2024-12-11 | 13 | 494 | 344 | 292 | 708 | 608 |
+| 30d | 2026-11-02 | 2 | 74 | 52 | 29 | 68 | 72 |
+| last60d | 2026-10-03 | 2 | 121 | 85 | 42 | 98 | 125 |
+| 90d | 2026-09-03 | 2 | 139 | 111 | 53 | 133 | 151 |
+| last180d | 2026-06-05 | 4 | 211 | 192 | 97 | 239 | 237 |
+| 360d | 2025-12-07 | 8 | 374 | 295 | 201 | 439 | 430 |
+| last720d | 2024-12-12 | 13 | 494 | 346 | 291 | 711 | 608 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for zellij lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:16:02Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:40:53Z._
