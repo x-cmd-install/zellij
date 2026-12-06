@@ -14,11 +14,11 @@ x install zellij
 
 ## 代码洞察
 
-合计: **615,272** 行代码（覆盖前 5 种语言、共 **912** 个文件）。
+合计: **615,425** 行代码（覆盖前 5 种语言、共 **912** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 600,350 | 7,604 | 36,559 | 836 |
+| Rust | 600,503 | 7,609 | 36,572 | 836 |
 | JavaScript | 6,822 | 473 | 650 | 24 |
 | Protobuf | 6,033 | 83 | 891 | 24 |
 | Toml | 705 | 28 | 80 | 24 |
@@ -43,27 +43,27 @@ x install zellij
 ## 发布
 
 - **最新版本**: `v0.46.1` (2026-11-24)
-- **最近提交**: 2026-12-04
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 34 个
 
 ## 流行度
 
-- **Star**: 36,506 · **Fork**: 1,604 · **开放 issue**: 3,068 · **贡献者**: 234
+- **Star**: 36,523 · **Fork**: 1,612 · **开放 issue**: 3,069 · **贡献者**: 235
 
 ## 累计统计
 
-- **发布数**: 73 · **已合并 PR**: 1692 · **开放 PR**: 422 · **已关闭 issue**: 1451 · **开放 issue**: 1617 · **提交数**: 3510
+- **发布数**: 73 · **已合并 PR**: 1694 · **开放 PR**: 425 · **已关闭 issue**: 1452 · **开放 issue**: 1617 · **提交数**: 3512
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 69 | 55 | 27 | 74 | 75 |
-| last60d | 2026-10-06 | 2 | 117 | 89 | 41 | 104 | 128 |
-| 90d | 2026-09-06 | 2 | 140 | 114 | 53 | 135 | 154 |
-| last180d | 2026-06-08 | 4 | 213 | 193 | 97 | 242 | 240 |
-| 360d | 2025-12-10 | 8 | 377 | 298 | 201 | 443 | 433 |
-| last720d | 2024-12-15 | 13 | 497 | 350 | 291 | 714 | 611 |
+| 30d | 2026-11-06 | 2 | 66 | 58 | 27 | 75 | 77 |
+| last60d | 2026-10-07 | 2 | 117 | 92 | 41 | 105 | 130 |
+| 90d | 2026-09-07 | 2 | 141 | 117 | 53 | 134 | 156 |
+| last180d | 2026-06-09 | 4 | 215 | 196 | 96 | 243 | 242 |
+| 360d | 2025-12-11 | 8 | 377 | 301 | 202 | 443 | 435 |
+| last720d | 2024-12-16 | 13 | 498 | 353 | 292 | 711 | 613 |
 
 ## Release 资产
 
@@ -104,19 +104,6 @@ x install zellij
 | [zellij-x86_64-unknown-linux-musl.sha256sum](https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-musl.sha256sum) | 114 B | `native/linux/x64/musl` |
 | [zellij-x86_64-unknown-linux-musl.tar.gz](https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-musl.tar.gz) | 35.1 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/zellij) 上共有 **127** 个发行版报告此项目。**27** 个 ✅ 已是最新上游版本，**66** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.46.1` | ✅ latest |
-| Homebrew | `0.46.1` | ✅ latest |
-| Nix unstable | `0.46.0` | ⚠️ outdated |
-| Void | `0.46.1` | ✅ latest |
-| Alpine edge | `0.45.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.45.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 zellij 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `zellij` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -126,4 +113,4 @@ zellij 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T07:57:59Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T07:39:36Z._
