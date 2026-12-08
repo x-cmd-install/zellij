@@ -14,11 +14,11 @@ x install zellij
 
 ## Code insight
 
-Total: **615,425** lines of code across **912** files in the top 5 languages.
+Total: **614,899** lines of code across **912** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 600,503 | 7,609 | 36,572 | 836 |
+| Rust | 599,977 | 7,639 | 36,607 | 836 |
 | JavaScript | 6,822 | 473 | 650 | 24 |
 | Protobuf | 6,033 | 83 | 891 | 24 |
 | Toml | 705 | 28 | 80 | 24 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.46.1` (2026-11-24)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 36,523 · **Forks**: 1,612 · **Open issues**: 3,069 · **Contributors**: 235
+- **Stars**: 36,597 · **Forks**: 1,616 · **Open issues**: 3,084 · **Contributors**: 236
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 1694 · **Open PRs**: 425 · **Closed issues**: 1452 · **Open issues**: 1617 · **Commits**: 3512
+- **Releases**: 73 · **Merged PRs**: 1701 · **Open PRs**: 430 · **Closed issues**: 1456 · **Open issues**: 1628 · **Commits**: 3519
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 66 | 58 | 27 | 75 | 77 |
-| last60d | 2026-10-07 | 2 | 117 | 92 | 41 | 105 | 130 |
-| 90d | 2026-09-07 | 2 | 141 | 117 | 53 | 134 | 156 |
-| last180d | 2026-06-09 | 4 | 215 | 196 | 96 | 243 | 242 |
-| 360d | 2025-12-11 | 8 | 377 | 301 | 202 | 443 | 435 |
-| last720d | 2024-12-16 | 13 | 498 | 353 | 292 | 711 | 613 |
+| 30d | 2026-11-08 | 2 | 73 | 60 | 31 | 82 | 0 |
+| last60d | 2026-10-09 | 2 | 119 | 95 | 44 | 115 | 0 |
+| 90d | 2026-09-09 | 2 | 147 | 119 | 56 | 139 | 0 |
+| last180d | 2026-06-11 | 4 | 222 | 199 | 100 | 251 | 0 |
+| 360d | 2025-12-13 | 8 | 384 | 306 | 206 | 454 | 0 |
+| last720d | 2024-12-18 | 13 | 505 | 358 | 296 | 719 | 618 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for zellij lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:39:35Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:13:08Z._
