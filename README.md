@@ -14,13 +14,13 @@ x install zellij
 
 ## Code insight
 
-Total: **621,726** lines of code across **920** files in the top 5 languages.
+Total: **622,661** lines of code across **920** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 606,743 | 7,788 | 37,044 | 844 |
+| Rust | 607,677 | 7,798 | 37,101 | 844 |
 | JavaScript | 6,860 | 585 | 652 | 24 |
-| Protobuf | 6,034 | 83 | 891 | 24 |
+| Protobuf | 6,035 | 83 | 891 | 24 |
 | Toml | 727 | 28 | 84 | 24 |
 | Sh | 510 | 4 | 60 | 4 |
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 36,634 · **Forks**: 1,644 · **Open issues**: 3,107 · **Contributors**: 243
+- **Stars**: 36,655 · **Forks**: 1,645 · **Open issues**: 3,107 · **Contributors**: 243
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 1723 · **Open PRs**: 446 · **Closed issues**: 1468 · **Open issues**: 1639 · **Commits**: 3541
+- **Releases**: 73 · **Merged PRs**: 1726 · **Open PRs**: 446 · **Closed issues**: 1469 · **Open issues**: 1638 · **Commits**: 3544
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 57 | 57 | 23 | 81 | 50 |
-| last60d | 2026-10-17 | 2 | 134 | 108 | 49 | 122 | 139 |
-| 90d | 2026-09-17 | 2 | 164 | 131 | 65 | 143 | 182 |
-| last180d | 2026-06-19 | 4 | 242 | 200 | 105 | 252 | 268 |
-| 360d | 2025-12-21 | 8 | 404 | 320 | 214 | 460 | 460 |
-| last720d | 2024-12-26 | 13 | 524 | 373 | 306 | 727 | 638 |
+| 30d | 2026-11-17 | 1 | 55 | 58 | 23 | 80 | 53 |
+| last60d | 2026-10-18 | 2 | 136 | 108 | 47 | 122 | 142 |
+| 90d | 2026-09-18 | 2 | 165 | 132 | 66 | 141 | 185 |
+| last180d | 2026-06-20 | 4 | 245 | 200 | 104 | 251 | 271 |
+| 360d | 2025-12-22 | 8 | 407 | 319 | 215 | 459 | 463 |
+| last720d | 2024-12-27 | 13 | 527 | 373 | 307 | 725 | 637 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for zellij lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:54:04Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:15:54Z._
