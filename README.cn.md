@@ -26,11 +26,11 @@ x install zellij
 
 ## OpenSSF Scorecard 评分
 
-总评分: **2.8 / 10**
+总评分: **3.3 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
+- **Code-Review** (2/10) — Found 8/30 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -48,22 +48,22 @@ x install zellij
 
 ## 流行度
 
-- **Star**: 36,728 · **Fork**: 1,649 · **开放 issue**: 3,109 · **贡献者**: 245
+- **Star**: 36,748 · **Fork**: 1,650 · **开放 issue**: 3,109 · **贡献者**: 245
 
 ## 累计统计
 
-- **发布数**: 73 · **已合并 PR**: 1735 · **开放 PR**: 443 · **已关闭 issue**: 1475 · **开放 issue**: 1634 · **提交数**: 3553
+- **发布数**: 73 · **已合并 PR**: 1735 · **开放 PR**: 443 · **已关闭 issue**: 1476 · **开放 issue**: 1633 · **提交数**: 3553
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 55 | 58 | 23 | 73 | 62 |
-| last60d | 2026-10-21 | 2 | 139 | 99 | 50 | 115 | 151 |
-| 90d | 2026-09-21 | 2 | 174 | 125 | 67 | 138 | 194 |
-| last180d | 2026-06-23 | 4 | 253 | 196 | 107 | 246 | 280 |
-| 360d | 2025-12-25 | 8 | 415 | 316 | 219 | 455 | 472 |
-| last720d | 2024-12-30 | 13 | 536 | 367 | 310 | 721 | 646 |
+| 30d | 2026-11-21 | 1 | 55 | 58 | 23 | 70 | 54 |
+| last60d | 2026-10-22 | 2 | 138 | 99 | 50 | 113 | 136 |
+| 90d | 2026-09-22 | 2 | 174 | 125 | 68 | 135 | 184 |
+| last180d | 2026-06-24 | 4 | 252 | 195 | 106 | 245 | 276 |
+| 360d | 2025-12-26 | 8 | 415 | 316 | 220 | 454 | 472 |
+| last720d | 2024-12-31 | 13 | 535 | 367 | 311 | 720 | 646 |
 
 ## Release 资产
 
@@ -113,4 +113,4 @@ zellij 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:58:03Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:35:30Z._
