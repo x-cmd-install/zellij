@@ -1,12 +1,3 @@
-- repo: wakemeops
-  subrepo: terminal
-  binname: zellij
-  visiblename: zellij
-  version: 0.35.2
-  origversion: 0.35.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: aerynos
   srcname: zellij
   visiblename: zellij
@@ -146,264 +137,6 @@
     - guddaff@protonmail.com
   licenses:
     - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: zellij
-  binname: zellij
-  visiblename: zellij
-  version: 0.40.0
-  origversion: 0.40.0-r0
-  status: outdated
-  summary: Terminal multiplexer
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: zellij
-  binname: zellij-bash-completion
-  visiblename: zellij-bash-completion
-  version: 0.40.0
-  origversion: 0.40.0-r0
-  status: outdated
-  summary: Bash completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: zellij
-  binname: zellij-doc
-  visiblename: zellij-doc
-  version: 0.40.0
-  origversion: 0.40.0-r0
-  status: outdated
-  summary: Terminal multiplexer (documentation)
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: zellij
-  binname: zellij-fish-completion
-  visiblename: zellij-fish-completion
-  version: 0.40.0
-  origversion: 0.40.0-r0
-  status: outdated
-  summary: Fish completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: zellij
-  binname: zellij-zsh-completion
-  visiblename: zellij-zsh-completion
-  version: 0.40.0
-  origversion: 0.40.0-r0
-  status: outdated
-  summary: Zsh completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: zellij
-  binname: zellij
-  visiblename: zellij
-  version: 0.40.0
-  origversion: 0.40.0-r0
-  status: outdated
-  summary: Terminal multiplexer
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: zellij
-  binname: zellij-bash-completion
-  visiblename: zellij-bash-completion
-  version: 0.40.0
-  origversion: 0.40.0-r0
-  status: outdated
-  summary: Bash completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: zellij
-  binname: zellij-doc
-  visiblename: zellij-doc
-  version: 0.40.0
-  origversion: 0.40.0-r0
-  status: outdated
-  summary: Terminal multiplexer (documentation)
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: zellij
-  binname: zellij-fish-completion
-  visiblename: zellij-fish-completion
-  version: 0.40.0
-  origversion: 0.40.0-r0
-  status: outdated
-  summary: Fish completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: zellij
-  binname: zellij-fishcomp
-  visiblename: zellij-fishcomp
-  version: 0.46.1
-  origversion: 0.46.1-r0
-  status: outdated
-  summary: Terminal workspace with batteries included (fish completions)
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: zellij
-  binname: zellij-zsh-completion
-  visiblename: zellij-zsh-completion
-  version: 0.40.0
-  origversion: 0.40.0-r0
-  status: outdated
-  summary: Zsh completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: zellij
-  binname: zellij
-  visiblename: zellij
-  version: 0.41.2
-  origversion: 0.41.2-r0
-  status: outdated
-  summary: Terminal multiplexer
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: zellij
-  binname: zellij-bash-completion
-  visiblename: zellij-bash-completion
-  version: 0.41.2
-  origversion: 0.41.2-r0
-  status: outdated
-  summary: Bash completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: zellij
-  binname: zellij-doc
-  visiblename: zellij-doc
-  version: 0.41.2
-  origversion: 0.41.2-r0
-  status: outdated
-  summary: Terminal multiplexer (documentation)
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: zellij
-  binname: zellij-fish-completion
-  visiblename: zellij-fish-completion
-  version: 0.41.2
-  origversion: 0.41.2-r0
-  status: outdated
-  summary: Fish completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: zellij
-  binname: zellij-zsh-completion
-  visiblename: zellij-zsh-completion
-  version: 0.41.2
-  origversion: 0.41.2-r0
-  status: outdated
-  summary: Zsh completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: zellij
-  binname: zellij
-  visiblename: zellij
-  version: 0.42.2
-  origversion: 0.42.2-r0
-  status: outdated
-  summary: Terminal multiplexer
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: zellij
-  binname: zellij-bash-completion
-  visiblename: zellij-bash-completion
-  version: 0.42.2
-  origversion: 0.42.2-r0
-  status: outdated
-  summary: Bash completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: zellij
-  binname: zellij-doc
-  visiblename: zellij-doc
-  version: 0.42.2
-  origversion: 0.42.2-r0
-  status: outdated
-  summary: Terminal multiplexer (documentation)
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: zellij
-  binname: zellij-fish-completion
-  visiblename: zellij-fish-completion
-  version: 0.42.2
-  origversion: 0.42.2-r0
-  status: outdated
-  summary: Fish completions for zellij
-  maintainers:
-    - guddaff@protonmail.com
-  licenses:
-    - MIT
 - repo: chimera
   subrepo: user
   srcname: zellij
@@ -415,6 +148,260 @@
   summary: Terminal workspace with batteries included (zsh completions)
   licenses:
     - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: zellij
+  binname: zellij
+  visiblename: zellij
+  version: 0.40.0
+  origversion: 0.40.0-r0
+  status: outdated
+  summary: Terminal multiplexer
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: zellij
+  binname: zellij-bash-completion
+  visiblename: zellij-bash-completion
+  version: 0.40.0
+  origversion: 0.40.0-r0
+  status: outdated
+  summary: Bash completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: zellij
+  binname: zellij-doc
+  visiblename: zellij-doc
+  version: 0.40.0
+  origversion: 0.40.0-r0
+  status: outdated
+  summary: Terminal multiplexer (documentation)
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: zellij
+  binname: zellij-fish-completion
+  visiblename: zellij-fish-completion
+  version: 0.40.0
+  origversion: 0.40.0-r0
+  status: outdated
+  summary: Fish completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: zellij
+  binname: zellij-zsh-completion
+  visiblename: zellij-zsh-completion
+  version: 0.40.0
+  origversion: 0.40.0-r0
+  status: outdated
+  summary: Zsh completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: zellij
+  binname: zellij
+  visiblename: zellij
+  version: 0.40.0
+  origversion: 0.40.0-r0
+  status: outdated
+  summary: Terminal multiplexer
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: zellij
+  binname: zellij-bash-completion
+  visiblename: zellij-bash-completion
+  version: 0.40.0
+  origversion: 0.40.0-r0
+  status: outdated
+  summary: Bash completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: zellij
+  binname: zellij-doc
+  visiblename: zellij-doc
+  version: 0.40.0
+  origversion: 0.40.0-r0
+  status: outdated
+  summary: Terminal multiplexer (documentation)
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: zellij
+  binname: zellij-fish-completion
+  visiblename: zellij-fish-completion
+  version: 0.40.0
+  origversion: 0.40.0-r0
+  status: outdated
+  summary: Fish completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: zellij
+  binname: zellij-zsh-completion
+  visiblename: zellij-zsh-completion
+  version: 0.40.0
+  origversion: 0.40.0-r0
+  status: outdated
+  summary: Zsh completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: chocolatey
+  binname: zellij
+  visiblename: Zellij
+  version: 0.46.2
+  origversion: null
+  status: newest
+  summary: A terminal workspace with batteries included.
+- repo: alpine_3_22
+  subrepo: community
+  srcname: zellij
+  binname: zellij
+  visiblename: zellij
+  version: 0.41.2
+  origversion: 0.41.2-r0
+  status: outdated
+  summary: Terminal multiplexer
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: zellij
+  binname: zellij-bash-completion
+  visiblename: zellij-bash-completion
+  version: 0.41.2
+  origversion: 0.41.2-r0
+  status: outdated
+  summary: Bash completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: zellij
+  binname: zellij-doc
+  visiblename: zellij-doc
+  version: 0.41.2
+  origversion: 0.41.2-r0
+  status: outdated
+  summary: Terminal multiplexer (documentation)
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: zellij
+  binname: zellij-fish-completion
+  visiblename: zellij-fish-completion
+  version: 0.41.2
+  origversion: 0.41.2-r0
+  status: outdated
+  summary: Fish completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: zellij
+  binname: zellij-zsh-completion
+  visiblename: zellij-zsh-completion
+  version: 0.41.2
+  origversion: 0.41.2-r0
+  status: outdated
+  summary: Zsh completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: zellij
+  binname: zellij
+  visiblename: zellij
+  version: 0.42.2
+  origversion: 0.42.2-r0
+  status: outdated
+  summary: Terminal multiplexer
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: zellij
+  binname: zellij-bash-completion
+  visiblename: zellij-bash-completion
+  version: 0.42.2
+  origversion: 0.42.2-r0
+  status: outdated
+  summary: Bash completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: zellij
+  binname: zellij-doc
+  visiblename: zellij-doc
+  version: 0.42.2
+  origversion: 0.42.2-r0
+  status: outdated
+  summary: Terminal multiplexer (documentation)
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: zellij
+  binname: zellij-fish-completion
+  visiblename: zellij-fish-completion
+  version: 0.42.2
+  origversion: 0.42.2-r0
+  status: outdated
+  summary: Fish completions for zellij
+  maintainers:
+    - guddaff@protonmail.com
+  licenses:
+    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: zellij
@@ -428,6 +415,13 @@
     - guddaff@protonmail.com
   licenses:
     - MIT
+- repo: chocolatey
+  binname: zellij.portable
+  visiblename: Zellij (Portable)
+  version: 0.46.2
+  origversion: null
+  status: newest
+  summary: A terminal workspace with batteries included.
 - repo: alpine_3_24
   subrepo: community
   srcname: zellij
@@ -545,13 +539,6 @@
     - guddaff@protonmail.com
   licenses:
     - MIT
-- repo: chocolatey
-  binname: zellij
-  visiblename: Zellij
-  version: 0.46.1
-  origversion: null
-  status: outdated
-  summary: A terminal workspace with batteries included.
 - repo: alpine_edge
   subrepo: community
   srcname: zellij
@@ -563,6 +550,15 @@
   summary: Terminal multiplexer
   maintainers:
     - guddaff@protonmail.com
+  licenses:
+    - MIT
+- repo: chromebrew
+  srcname: zellij
+  visiblename: zellij
+  version: 0.46.2
+  origversion: null
+  status: newest
+  summary: A terminal multiplexer
   licenses:
     - MIT
 - repo: alpine_edge
@@ -714,20 +710,15 @@
   summary: Terminal workspace with batteries included (documentation)
   licenses:
     - MIT
-- repo: chocolatey
-  binname: zellij.portable
-  visiblename: Zellij (Portable)
-  version: 0.46.1
-  origversion: null
-  status: outdated
-  summary: A terminal workspace with batteries included.
-- repo: chromebrew
+- repo: chimera
+  subrepo: user
   srcname: zellij
-  visiblename: zellij
+  binname: zellij-fishcomp
+  visiblename: zellij-fishcomp
   version: 0.46.1
-  origversion: null
+  origversion: 0.46.1-r0
   status: outdated
-  summary: A terminal multiplexer
+  summary: Terminal workspace with batteries included (fish completions)
   licenses:
     - MIT
 - repo: crux_37
@@ -750,6 +741,21 @@
   summary: A terminal workspace with batteries included
   maintainers:
     - tbier@posteo.de
+- repo: debian_14
+  subrepo: forky/main
+  srcname: zellij
+  binnames:
+    - zellij
+    - zellij-plugins-default
+  visiblename: zellij
+  version: 0.46.2
+  origversion: 0.46.2+ds-2
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - weepingclown@debian.org
+  categories:
+    - x11
 - repo: debian_unstable
   subrepo: sid/main
   srcname: zellij
@@ -758,7 +764,7 @@
     - zellij-plugins-default
   visiblename: zellij
   version: 0.46.2
-  origversion: 0.46.2+ds-2
+  origversion: 0.46.2+ds-5
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -773,7 +779,7 @@
     - zellij-plugins-default
   visiblename: zellij
   version: 0.46.2
-  origversion: 0.46.2+ds-2
+  origversion: 0.46.2+ds-5
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -887,6 +893,21 @@
   origversion: null
   status: rolling
   summary: Pluggable terminal workspace, with terminal multiplexer as the base feature
+- repo: kali_rolling
+  subrepo: main
+  srcname: zellij
+  binnames:
+    - zellij
+    - zellij-plugins-default
+  visiblename: zellij
+  version: 0.46.2
+  origversion: 0.46.2+ds-2
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - weepingclown@debian.org
+  categories:
+    - x11
 - repo: liguros_stable
   srcname: app-misc/zellij
   visiblename: app-misc/zellij
@@ -1032,9 +1053,9 @@
   srcname: zellij
   binname: zellij
   visiblename: zellij
-  version: 0.46.1
-  origversion: 0.46.1-1
-  status: outdated
+  version: 0.46.2
+  origversion: 0.46.2-1
+  status: newest
   summary: A terminal multiplexer
   licenses:
     - MIT
@@ -1213,6 +1234,15 @@
     - nixpkgs@perchun.it
   licenses:
     - MIT
+- repo: wakemeops
+  subrepo: terminal
+  binname: zellij
+  visiblename: zellij
+  version: 0.44.2
+  origversion: 0.44.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: nix_unstable
   srcname: zellij-unwrapped
   visiblename: zellij-unwrapped
@@ -1229,15 +1259,6 @@
     - nixpkgs@perchun.it
   licenses:
     - MIT
-- repo: wakemeops
-  subrepo: terminal
-  binname: zellij
-  visiblename: zellij
-  version: 0.43.0
-  origversion: 0.43.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: zellij
@@ -1382,9 +1403,9 @@
   srcname: bin/zellij
   binname: bin/zellij
   visiblename: bin/zellij
-  version: 0.46.1
+  version: 0.46.2
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -1403,9 +1424,9 @@
 - repo: t2
   srcname: zellij
   visiblename: zellij
-  version: 0.46.1
+  version: 0.46.2
   origversion: null
-  status: outdated
+  status: newest
   summary: A terminal workspace with batteries included
   maintainers:
     - rene@exactco.de
@@ -1423,87 +1444,6 @@
   summary: A terminal workspace with batteries included
   maintainers:
     - me@xjonathan.dev
-- repo: terra_rawhide
-  srcname: zellij
-  binname: zellij
-  visiblename: zellij
-  version: 0.46.2
-  origversion: 0.46.2-1.fcrawhide
-  status: newest
-  summary: Terminal workspace with batteries included
-  licenses:
-    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
-  categories:
-    - Unspecified
-- repo: terra_rawhide
-  srcname: zellij
-  binname: zellij
-  visiblename: zellij
-  version: 0.46.2
-  origversion: 0.46.2-1.fcrawhide
-  status: newest
-  summary: Terminal workspace with batteries included
-  licenses:
-    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
-  categories:
-    - Unspecified
-- repo: terra_rawhide
-  srcname: zellij
-  binname: zellij-debuginfo
-  visiblename: zellij-debuginfo
-  version: 0.46.2
-  origversion: 0.46.2-1.fcrawhide
-  status: newest
-  summary: Debug information for package zellij
-  licenses:
-    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
-  categories:
-    - Development/Debug
-- repo: terra_rawhide
-  srcname: zellij
-  binname: zellij-debuginfo
-  visiblename: zellij-debuginfo
-  version: 0.46.2
-  origversion: 0.46.2-1.fcrawhide
-  status: newest
-  summary: Debug information for package zellij
-  licenses:
-    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
-  categories:
-    - Development/Debug
-- repo: terra_rawhide
-  srcname: zellij
-  binname: zellij-debugsource
-  visiblename: zellij-debugsource
-  version: 0.46.2
-  origversion: 0.46.2-1.fcrawhide
-  status: newest
-  summary: Debug sources for package zellij
-  licenses:
-    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
-  categories:
-    - Development/Debug
-- repo: wakemeops
-  subrepo: terminal
-  binname: zellij
-  visiblename: zellij
-  version: 0.42.2
-  origversion: 0.42.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: terra_rawhide
-  srcname: zellij
-  binname: zellij-debugsource
-  visiblename: zellij-debugsource
-  version: 0.46.2
-  origversion: 0.46.2-1.fcrawhide
-  status: newest
-  summary: Debug sources for package zellij
-  licenses:
-    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
-  categories:
-    - Development/Debug
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
   srcname: zellij
@@ -1512,7 +1452,7 @@
     - zellij-plugins-default
   visiblename: zellij
   version: 0.46.2
-  origversion: 0.46.2+ds-2
+  origversion: 0.46.2+ds-5
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -1532,6 +1472,96 @@
     - alerque@aur
   licenses:
     - MIT
+- repo: terra_rawhide
+  srcname: zellij
+  binname: zellij
+  visiblename: zellij
+  version: 0.46.2
+  origversion: 0.46.2-1.fcrawhide
+  status: newest
+  summary: Terminal workspace with batteries included
+  licenses:
+    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: zellij
+  binname: zellij
+  visiblename: zellij
+  version: 0.46.2
+  origversion: 0.46.2-1.fcrawhide
+  status: newest
+  summary: Terminal workspace with batteries included
+  licenses:
+    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: zellij
+  binname: zellij-debuginfo
+  visiblename: zellij-debuginfo
+  version: 0.46.2
+  origversion: 0.46.2-1.fcrawhide
+  status: newest
+  summary: Debug information for package zellij
+  licenses:
+    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: zellij
+  binname: zellij-debuginfo
+  visiblename: zellij-debuginfo
+  version: 0.46.2
+  origversion: 0.46.2-1.fcrawhide
+  status: newest
+  summary: Debug information for package zellij
+  licenses:
+    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
+  categories:
+    - Development/Debug
+- repo: wakemeops
+  subrepo: terminal
+  binname: zellij
+  visiblename: zellij
+  version: 0.44.1
+  origversion: 0.44.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: zellij
+  visiblename: zellij
+  version: 0.44.0
+  origversion: 0.44.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: terra_rawhide
+  srcname: zellij
+  binname: zellij-debugsource
+  visiblename: zellij-debugsource
+  version: 0.46.2
+  origversion: 0.46.2-1.fcrawhide
+  status: newest
+  summary: Debug sources for package zellij
+  licenses:
+    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: zellij
+  binname: zellij-debugsource
+  visiblename: zellij-debugsource
+  version: 0.46.2
+  origversion: 0.46.2-1.fcrawhide
+  status: newest
+  summary: Debug sources for package zellij
+  licenses:
+    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND 0BSD AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND MIT) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT OR Apache-2.0) AND BSL-1.0 AND CC0-1.0 AND (CC0-1.0 OR MIT-0 OR Apache-2.0) AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-2-Clause) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
+  categories:
+    - Development/Debug
 - repo: void_x86_64
   subrepo: x86_64
   srcname: zellij
@@ -1549,9 +1579,18 @@
   subrepo: terminal
   binname: zellij
   visiblename: zellij
+  version: 0.46.2
+  origversion: 0.46.2-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: zellij
+  visiblename: zellij
   version: 0.46.1
   origversion: 0.46.1-1~ops2deb
-  status: outdated
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -1594,35 +1633,26 @@
   subrepo: terminal
   binname: zellij
   visiblename: zellij
-  version: 0.44.2
-  origversion: 0.44.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: zellij
-  visiblename: zellij
-  version: 0.44.1
-  origversion: 0.44.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: zellij
-  visiblename: zellij
-  version: 0.44.0
-  origversion: 0.44.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: zellij
-  visiblename: zellij
   version: 0.43.1
   origversion: 0.43.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: zellij
+  visiblename: zellij
+  version: 0.43.0
+  origversion: 0.43.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: zellij
+  visiblename: zellij
+  version: 0.42.2
+  origversion: 0.42.2-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -1776,6 +1806,15 @@
   visiblename: zellij
   version: 0.36.0
   origversion: 0.36.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: zellij
+  visiblename: zellij
+  version: 0.35.2
+  origversion: 0.35.2-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
